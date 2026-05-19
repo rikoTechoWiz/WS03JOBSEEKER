@@ -1,0 +1,9 @@
+<?php
+loadPartials('listings/create');
+
+
+
+
+
+
+?>
